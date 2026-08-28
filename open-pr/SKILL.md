@@ -8,6 +8,8 @@ Before filing a PR check whether a PR for this branch already exists. Review dif
 PR titles becomes commit messsages, so follow conventional commit guidelines, check git history for examples.
 
 Add a blurb to end of the PR description about what model and harness is making this changes. one-line in italic.
+eg: *Implemented by <Model-Name> (<effort/reasoning/thinking level>) through the <harness-name> harness.*
+If you can't figure out effort/reasoning/thinking level just don't include it.
 
 Prefer a concise, human-readable title that explains why change matters:
 
