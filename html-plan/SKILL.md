@@ -1,6 +1,6 @@
 ---
-name: html-upload
-description: read to know instructions for uploading html when user asks for html
+name: html-plan
+description: read this when creating an HTML plan or report and asked to upload it
 ---
 
 Use `postplan` as follows:
@@ -16,6 +16,7 @@ It will return a url. Give it to the user.
 - Dark mode.
 - Written in ASD-STE100 Simplified Technical English.
 - `postplan` is only for uploading HTML files. Other file formats are prohibited.
+- Create the HTML file in the current working directory (i.e. the project directory), under `.plans` (create it if it doesn't exist). Delete the file after uploading.
 
 ## Layout
 
@@ -47,4 +48,4 @@ Only split a table into more columns when each column is genuinely scanned on it
 
 ## Trimming metadata
 
-Only keep metadata that changes the reader's decision. Drop fields like "Mode" or "Standard" from the top summary unless the user asks for them. Date and scope (what was audited) are enough.
+Only keep metadata that changes the reader's decision. Date and scope (what was audited) are enough.
