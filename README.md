@@ -1,9 +1,9 @@
-# skills
+# stackett
 
-My collection of self-made agent skills.
+My collection of self-made agent skills, called Stackett.
 
 ```bash
-npx skills add RazoBeckett/skills
+npx skills add RazoBeckett/stackett
 ```
 
 
