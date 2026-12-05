@@ -29,4 +29,6 @@ BAD
 GOOD
 > My "new worktree" default was ignored when starting new threads on existing worktrees. Super unintuitive. Now your preferences always apply.
 
+Attach screenshots or GIFs as PR evidence with `gh pr create --attach <path>` instead of committing generated proof files to the repository. A matching relative image reference in the PR body is rewritten to the uploaded attachment.
+
 Open a real PR rather than a draft so review bots run.
