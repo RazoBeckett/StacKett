@@ -1,6 +1,14 @@
 ---
 name: copywriting
 description: Use when writing persuasive copy - emails, ads, sales pages, hooks, video scripts, or any text meant to move a reader toward one action. Covers foundation research, hooks, body writing, and CTAs.
+metadata:
+  sources: |
+    Alicia Joseph
+      https://www.youtube.com/watch?v=tczX6CBEcDQ
+      https://www.youtube.com/watch?v=y_44rND-Jb4
+      https://www.youtube.com/watch?v=Cw4YQYVqW-s
+    Tyson 4D
+      https://www.youtube.com/watch?v=OC0nBt3nuDg
 ---
 
 Copy exists to move one reader toward one action. Every lever below serves that: the **spine** is the single belief the copy pushes, the **bait** is what earns the next line, the **shift** is how the reader's old belief becomes the new one, and **grade-3** is the language bar that keeps all of it working.
@@ -79,3 +87,4 @@ Before calling it done, reread the whole draft hunting only for these three thin
 3. Any line that isn't in service of the spine - cut it.
 
 **Completion criterion:** all three passes are done and the draft is shorter than it was going in.
+
