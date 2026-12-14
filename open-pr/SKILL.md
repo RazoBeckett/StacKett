@@ -7,7 +7,7 @@ Before filing a PR check whether a PR for this branch already exists. Review dif
 
 PR titles becomes commit messsages, so follow conventional commit guidelines, check git history for examples.
 
-Add a blurb to end of the PR description about what model and harness is making this changes. one-line in italic.
+Add a blurb to end of the PR description(footer) about what model and harness is making this changes. one-line in italic.
 template: *Implemented by <Model-Name> (<effort/reasoning/thinking level>) through the <harness-name> harness.*
 eg: *Implemented by gpt-5.6-luna (medium) through the pi harness.*
 If you can't figure out effort/reasoning/thinking level just don't include it.
@@ -28,6 +28,8 @@ BAD
 
 GOOD
 > My "new worktree" default was ignored when starting new threads on existing worktrees. Super unintuitive. Now your preferences always apply.
+
+Never add a validation or verification section to the description (commands run, test counts, "Verified with...", "Tested in...").
 
 Attach screenshots or GIFs as PR evidence with `gh pr create --attach <path>` instead of committing generated proof files to the repository. A matching relative image reference in the PR body is rewritten to the uploaded attachment.
 
