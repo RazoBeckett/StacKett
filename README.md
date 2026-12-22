@@ -16,7 +16,7 @@ npx skills add RazoBeckett/stackett
 
 **[copywriting](copywriting/SKILL.md).** writes persuasive copy aimed at one reader and one action.
 
-**[unslop](unslop/SKILL.md).** strips AI tells out of any draft and rewrites it into plain words with a real voice.
+**[unslop](unslop/SKILL.md).** strips AI tells out of any draft and rewrites it into plain words with a real voice. *credits: [link](https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md)*
 
 **[ts-link](ts-link/SKILL.md).** shares a local port privately on your Tailscale tailnet.
 
