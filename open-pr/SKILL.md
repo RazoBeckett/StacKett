@@ -1,6 +1,6 @@
 ---
 name: open-pr
-description: Use when the user asks to "open PR", "create a PR", or anything along those lines.
+description: Required workflow for opening pull requests, Use when the user asks to "open PR", "create a PR", or anything along those lines.
 ---
 
 Before filing a PR check whether a PR for this branch already exists. Review diff locally against PR's base branch to make sure its contents match the goal.
