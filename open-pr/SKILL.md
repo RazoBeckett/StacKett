@@ -29,6 +29,8 @@ GOOD
 
 Never add a validation or verification section to the description (commands run, test counts, "Verified with...", "Tested in...").
 
+When a visual explains a change faster than words, add one. Use a small Mermaid diagram for changes to architecture, flow, or state, and a Mermaid chart or a table for measured before-and-after numbers. Show only the part that changed, not the whole PR.
+
 Attach screenshots or GIFs as PR evidence with `gh pr create --attach <path>` instead of committing generated proof files to the repository. A matching relative image reference in the PR body is rewritten to the uploaded attachment.
 
 End the PR description with an italic footer crediting every model that implemented changes, biggest contribution first, not just yourself. Never guess.
